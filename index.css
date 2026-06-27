@@ -1,0 +1,266 @@
+*{
+    margin: 0;
+
+    font-family: sans-serif;
+}
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin-top: 30px;
+
+}
+.box2{
+    font-size: 30px;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+
+}
+.box2 button{
+    background-color: #608AF5;
+    border: none;
+    border-radius: 10px;
+    padding: 15px;
+    font-size: 20px;
+}
+.icon{
+    display: none;
+}
+.cont{
+    display: flex;
+    justify-content: space-between;
+    
+    width: 80%;
+    margin-top: 100px;
+    align-items: center;
+    margin: auto;
+    margin-top: 50px;
+    
+}
+.cont1{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    width: 40%;
+    font-size: 25px;
+    row-gap: 30px;
+    
+    
+
+}
+.other{
+    margin-top: 20px;
+    width: 560px;
+}
+.pho{
+    font-size: 28px;
+   
+}
+.hho
+{
+    color: rgb(53, 53, 155);
+    text-align: center;
+    margin-top: 70px;
+}
+.book1{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    row-gap: 10px;
+    width: 250px;
+    height: 250px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgb(210, 210, 210);
+}
+.book1 h1{
+    font-size: 20px;
+}
+.book1 img{
+    width: 200px;
+}
+.book2{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    row-gap: 10px;
+    width: 250px;
+    height: 250px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgb(210, 210, 210);
+
+}
+.book2 h1{
+    font-size: 20px;
+}
+.book2 img{
+    width: 200px;
+}
+.book3{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    row-gap: 10px;
+    width: 250px;
+    height: 250px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgb(210, 210, 210);
+
+}
+.book3 h1{
+    font-size: 20px;
+}
+.book3 img{
+    width: 200px;
+}
+.book{
+    display: flex;
+    justify-content: center;
+    margin-top: 70px;
+    gap: 150px;
+}
+.team2{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    row-gap: 10px;
+    width: 300px;
+    height: 250px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgb(210, 210, 210);
+
+}
+.team img{
+    width: 250px;
+    justify-content: end;
+    align-items: end;
+}
+.team3{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    row-gap: 10px;
+    width: 300px;
+    height: 250px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgb(210, 210, 210);
+
+}.team4{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    row-gap: 10px;
+    width: 300px;
+    height: 250px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgb(210, 210, 210);
+
+}
+.color{
+    color: blueviolet;
+}
+.col{
+    color: rgb(44, 44, 142);
+}
+.team {
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    margin-top: 70px;
+    
+}
+.team1{
+    text-align: center;
+    margin-top: 150px;
+    color: rgb(53, 53, 151);
+}
+.card{
+    color: rgb(43, 43, 137);
+    margin-top: 150px;
+    text-align: center;
+}
+.cardo{
+    margin-top: 70px;
+    display: flex;
+    align-items: center;
+    gap: 100px;
+    justify-content: center;
+}
+.cardo img{
+    width: 200px;
+}
+.card1{
+
+}
+.finish img{
+    width: 100%;
+    
+}
+.finish h1{
+    margin-top: -50px;
+    color: white;
+    text-align: center;
+}
+@media (max-width:510px) {
+    .box2{
+        display: none;
+    }
+    .icon{
+        display: block;
+    }
+    .cont1{
+         width: 100%;
+    }
+    .cont{
+        display: flex;
+        flex-direction: column-reverse;
+       
+        
+    }
+    .img1{
+        width: 350px;
+    }
+    .raul{
+        width: 350px;
+        font-size: 36px;
+    }
+    .other{
+        width: 350px;
+    }
+    .book{
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        row-gap: 50px;
+    }
+    .team{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        row-gap: 50px;
+    }
+    .cardo{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content:center ;
+    }
+    .finish{
+        width: 100%;
+       
+    }
+    .finish h1{
+         font-size: 15px;
+         margin-top: -25px;
+     
+    }
+}
